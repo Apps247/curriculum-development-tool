@@ -48,7 +48,7 @@
                         @include('layouts.guide')
 
                         <div style="float:right;">
-                            <button style="border: none; background: none; outline: none;" data-toggle="modal" data-target="#createProgramModal" onclick="verification()">
+                            <button style="border: none; background: none; outline: none;" data-bs-toggle="modal" data-bs-target="#createProgramModal" onclick="verification()">
                                 <i class="bi bi-plus-circle text-white"></i>
                             </button>
                         </div>
@@ -81,18 +81,18 @@
                             <td>{{$program->faculty}} </td>
                             <td>{{$program->level}}</td>
                             @if ($program->last_modified_user != NULL)
-                                <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$program->last_modified_user}}">{{$program->timeSince}}</p></td>
+                                <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$program->last_modified_user}}">{{$program->timeSince}}</p></td>
                             @else
                                 <td>{{$program->timeSince}}</td>
                             @endif
                             <td>
                                 <!-- actions drop down -->
                                 <div class="btn-group">
-                                <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                     <div class="dropdown-menu">
                                         <a class="dropdown-item" href="{{route('programWizard.step1', $program->program_id)}}">Edit</a>
                                         <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                        <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($programUsers[$program->program_id] as $counter => $programUser){{$counter + 1}}. {{$programUser->name}}<br>@endforeach" data-modal="addProgramCollaboratorsModal{{$program->program_id}}">
+                                        <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($programUsers[$program->program_id] as $counter => $programUser){{$counter + 1}}. {{$programUser->name}}<br>@endforeach" data-modal="addProgramCollaboratorsModal{{$program->program_id}}">
                                             <div>
                                                 Collaborators
                                                 <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -101,9 +101,9 @@
                                                 </span>
                                             </div>
                                         </div>
-                                        <a class="dropdown-item" data-toggle="modal" data-target="#duplicateProgramConfirmation{{$program->program_id}}">Duplicate</a>
+                                        <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#duplicateProgramConfirmation{{$program->program_id}}">Duplicate</a>
                                         <div class="dropdown-divider"></div>
-                                        <a class="dropdown-item text-danger" data-toggle="modal" data-target="#deleteProgram{{$index}}" href=#>Delete</a>
+                                        <a class="dropdown-item text-danger" data-bs-toggle="modal" data-bs-target="#deleteProgram{{$index}}" href=#>Delete</a>
                                     </div>
                                 </div>
                                 <!-- end drop down -->
@@ -197,18 +197,18 @@
                             <td>{{$program->faculty}} </td>
                             <td>{{$program->level}}</td>
                             @if ($program->last_modified_user != NULL)
-                                <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$program->last_modified_user}}">{{$program->timeSince}}</p></td>
+                                <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$program->last_modified_user}}">{{$program->timeSince}}</p></td>
                             @else
                                 <td>{{$program->timeSince}}</td>
                             @endif
                             <td>
                                 <!-- actions drop down -->
                                 <div class="btn-group">
-                                <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                     <div class="dropdown-menu">
                                         <a class="dropdown-item" href="{{route('programWizard.step1', $program->program_id)}}">Edit</a>
                                         <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                        <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($programUsers[$program->program_id] as $counter => $programUser){{$counter + 1}}. {{$programUser->name}}<br>@endforeach" data-modal="addProgramCollaboratorsModal{{$program->program_id}}">
+                                        <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($programUsers[$program->program_id] as $counter => $programUser){{$counter + 1}}. {{$programUser->name}}<br>@endforeach" data-modal="addProgramCollaboratorsModal{{$program->program_id}}">
                                             <div>
                                                 Collaborators
                                                 <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -217,7 +217,7 @@
                                                 </span>
                                             </div>
                                         </div>
-                                        <a class="dropdown-item" data-toggle="modal" data-target="#duplicateProgramConfirmation{{$program->program_id}}">Duplicate</a>
+                                        <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#duplicateProgramConfirmation{{$program->program_id}}">Duplicate</a>
                                     </div>
                                 </div>
                                 <!-- end drop down -->
@@ -283,17 +283,17 @@
                             <td>{{$program->faculty}} </td>
                             <td>{{$program->level}}</td>
                             @if ($program->last_modified_user != NULL)
-                                <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$program->last_modified_user}}">{{$program->timeSince}}</p></td>
+                                <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$program->last_modified_user}}">{{$program->timeSince}}</p></td>
                             @else
                                 <td>{{$program->timeSince}}</td>
                             @endif
                             <td>
                                 <!-- actions drop down -->
                                 <div class="btn-group">
-                                <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                     <div class="dropdown-menu">
                                         <a class="dropdown-item" href="{{route('programWizard.step4', $program->program_id)}}">View</a>
-                                        <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($programUsers[$program->program_id] as $counter => $programUser){{$counter + 1}}. {{$programUser->name}}<br>@endforeach" data-modal="addProgramCollaboratorsModal{{$program->program_id}}">
+                                        <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($programUsers[$program->program_id] as $counter => $programUser){{$counter + 1}}. {{$programUser->name}}<br>@endforeach" data-modal="addProgramCollaboratorsModal{{$program->program_id}}">
                                             <div>
                                                 Collaborators
                                                 <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -331,7 +331,7 @@
                     @include('layouts.guide')
 
                         <div style="float:right;">
-                            <button style="border: none; background: none; outline: none;" data-toggle="modal" data-target="#methodToCreateNewCourse">
+                            <button style="border: none; background: none; outline: none;" data-bs-toggle="modal" data-bs-target="#methodToCreateNewCourse">
                                 <i class="bi bi-plus-circle text-white"></i>
                             </button>
                         </div>
@@ -370,7 +370,7 @@
                                         <td>{{$course->year}} {{$course->semester}}</td>
                                         <td class="align-middle">
                                             @if ($progressBar[$course->course_id] == 0)
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -382,7 +382,7 @@
                                                     <div class="progress-bar bg-success" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             @else
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar bg-info" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
@@ -395,14 +395,14 @@
                                             <div class="row">
                                                 <div class="d-flex justify-content-center">
                                                     @if(count($coursesPrograms[$course->course_id]) > 0)
-                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
+                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-bs-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
                                                             <i class="bi bi-map" style="font-size:x-large; text-align:center;"></i>
                                                             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill badge badge-dark">
                                                                 {{ count($coursesPrograms[$course->course_id]) }}
                                                             </span>
                                                         </div>
                                                     @else
-                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
+                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-bs-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
                                                     @endif
                                                 </div>
                                             </div>
@@ -415,7 +415,7 @@
                                         <td>{{$course->year}} {{$course->semester}}</td>
                                         <td class="align-middle">
                                             @if ($progressBar[$course->course_id] == 0)
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -427,7 +427,7 @@
                                                     <div class="progress-bar bg-success" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             @else
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar bg-info" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
@@ -440,32 +440,32 @@
                                             <div class="row">
                                                 <div class="d-flex justify-content-center">
                                                     @if(count($coursesPrograms[$course->course_id]) > 0)
-                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
+                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-bs-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
                                                             <i class="bi bi-map" style="font-size:x-large; text-align:center;"></i>
                                                             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill badge badge-dark">
                                                                 {{ count($coursesPrograms[$course->course_id]) }}
                                                             </span>
                                                         </div>
                                                     @else
-                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
+                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-bs-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
                                                     @endif
                                                 </div>
                                             </div>
                                         </td>
                                     @endif
                                     @if ($course->last_modified_user != NULL)
-                                        <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$course->last_modified_user}}">{{$course->timeSince}}</p></td>
+                                        <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$course->last_modified_user}}">{{$course->timeSince}}</p></td>
                                     @else
                                         <td>{{$course->timeSince}}</td>
                                     @endif
                                     <td>
                                         <!-- actions drop down -->
                                         <div class="btn-group">
-                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                             <div class="dropdown-menu">
                                                 <a class="dropdown-item" href="{{route('courseWizard.step1', $course->course_id)}}">Edit</a>
                                                 <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($courseUsers[$course->course_id] as $counter => $courseUser){{$counter + 1}}. {{$courseUser->name}}<br>@endforeach" data-modal="addCourseCollaboratorsModal{{$course->course_id}}">
+                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($courseUsers[$course->course_id] as $counter => $courseUser){{$counter + 1}}. {{$courseUser->name}}<br>@endforeach" data-modal="addCourseCollaboratorsModal{{$course->course_id}}">
                                                     <div>
                                                         Collaborators
                                                         <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -474,9 +474,9 @@
                                                         </span>
                                                     </div>
                                                 </div>
-                                                <a class="dropdown-item" data-toggle="modal" data-target="#duplicateCourseConfirmation{{$course->course_id}}">Duplicate</a>
+                                                <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#duplicateCourseConfirmation{{$course->course_id}}">Duplicate</a>
                                                 <div class="dropdown-divider"></div>
-                                                <a class="dropdown-item text-danger" data-toggle="modal" data-target="#deleteCourseConfirmation{{$course->course_id}}" href=#>Delete</a>
+                                                <a class="dropdown-item text-danger" data-bs-toggle="modal" data-bs-target="#deleteCourseConfirmation{{$course->course_id}}" href=#>Delete</a>
                                             </div>
                                         </div>
 
@@ -609,7 +609,7 @@
                                         <td>{{$course->year}} {{$course->semester}}</td>
                                         <td class="align-middle">
                                             @if ($progressBar[$course->course_id] == 0)
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -621,7 +621,7 @@
                                                     <div class="progress-bar bg-success" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             @else
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar bg-info" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
@@ -634,14 +634,14 @@
                                             <div class="row">
                                                 <div class="d-flex justify-content-center">
                                                     @if(count($coursesPrograms[$course->course_id]) > 0)
-                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
+                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-bs-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
                                                             <i class="bi bi-map" style="font-size:x-large; text-align:center;"></i>
                                                             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill badge badge-dark">
                                                                 {{ count($coursesPrograms[$course->course_id]) }}
                                                             </span>
                                                         </div>
                                                     @else
-                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
+                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-bs-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
                                                     @endif
                                                 </div>
                                             </div>
@@ -653,7 +653,7 @@
                                         <td>{{$course->year}} {{$course->semester}}</td>
                                         <td class="align-middle">
                                             @if ($progressBar[$course->course_id] == 0)
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -665,7 +665,7 @@
                                                     <div class="progress-bar bg-success" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             @else
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar bg-info" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
@@ -678,32 +678,32 @@
                                             <div class="row">
                                                 <div class="d-flex justify-content-center">
                                                     @if(count($coursesPrograms[$course->course_id]) > 0)
-                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
+                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-bs-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
                                                             <i class="bi bi-map" style="font-size:x-large; text-align:center;"></i>
                                                             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill badge badge-dark">
                                                                 {{ count($coursesPrograms[$course->course_id]) }}
                                                             </span>
                                                         </div>
                                                     @else
-                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
+                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-bs-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
                                                     @endif
                                                 </div>
                                             </div>
                                         </td>
                                     @endif
                                     @if ($course->last_modified_user != NULL)
-                                        <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$course->last_modified_user}}">{{$course->timeSince}}</p></td>
+                                        <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$course->last_modified_user}}">{{$course->timeSince}}</p></td>
                                     @else
                                         <td>{{$course->timeSince}}</td>
                                     @endif
                                     <td>
                                         <!-- actions drop down -->
                                         <div class="btn-group">
-                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                             <div class="dropdown-menu">
                                                 <a class="dropdown-item" href="{{route('courseWizard.step1', $course->course_id)}}">Edit</a>
                                                 <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($courseUsers[$course->course_id] as $counter => $courseUser){{$counter + 1}}. {{$courseUser->name}}<br>@endforeach" data-modal="addCourseCollaboratorsModal{{$course->course_id}}">
+                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($courseUsers[$course->course_id] as $counter => $courseUser){{$counter + 1}}. {{$courseUser->name}}<br>@endforeach" data-modal="addCourseCollaboratorsModal{{$course->course_id}}">
                                                     <div>
                                                         Collaborators
                                                         <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -712,7 +712,7 @@
                                                         </span>
                                                     </div>
                                                 </div>
-                                                <a class="dropdown-item" data-toggle="modal" data-target="#duplicateCourseConfirmation{{$course->course_id}}">Duplicate</a>
+                                                <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#duplicateCourseConfirmation{{$course->course_id}}">Duplicate</a>
                                             </div>
                                         </div>
 
@@ -815,7 +815,7 @@
                                         <td>{{$course->year}} {{$course->semester}}</td>
                                         <td class="align-middle">
                                             @if ($progressBar[$course->course_id] == 0)
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -827,7 +827,7 @@
                                                     <div class="progress-bar bg-success" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             @else
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar bg-info" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
@@ -840,14 +840,14 @@
                                             <div class="row">
                                                 <div class="d-flex justify-content-center">
                                                     @if(count($coursesPrograms[$course->course_id]) > 0)
-                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
+                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-bs-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
                                                             <i class="bi bi-map" style="font-size:x-large; text-align:center;"></i>
                                                             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill badge badge-dark">
                                                                 {{ count($coursesPrograms[$course->course_id]) }}
                                                             </span>
                                                         </div>
                                                     @else
-                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
+                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-bs-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
                                                     @endif
                                                 </div>
                                             </div>
@@ -859,7 +859,7 @@
                                         <td>{{$course->year}} {{$course->semester}}</td>
                                         <td class="align-middle">
                                             @if ($progressBar[$course->course_id] == 0)
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
@@ -871,7 +871,7 @@
                                                     <div class="progress-bar bg-success" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
                                                 </div>
                                             @else
-                                                <div class="bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
+                                                <div class="bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="{{$progressBarMsg[$course->course_id]['statusMsg']}}">
                                                     <p class="text-center mb-0">{{$progressBar[$course->course_id]}}%</p>
                                                     <div class="progress">
                                                         <div class="progress-bar bg-info" role="progressbar" style="width:{{$progressBar[$course->course_id]}}%;" aria-valuenow="{{$progressBar[$course->course_id]}}" aria-valuemin="0" aria-valuemax="100"></div>
@@ -884,32 +884,32 @@
                                             <div class="row">
                                                 <div class="d-flex justify-content-center">
                                                     @if(count($coursesPrograms[$course->course_id]) > 0)
-                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
+                                                        <div class="bg-transparent position-relative pr-2 pl-2" data-bs-toggle="tooltip" data-html="true" title="@foreach($coursesPrograms[$course->course_id] as $i => $courseProgram){{$i + 1}}. {{$courseProgram->program}}<br>@endforeach" data-bs-placement="right">
                                                             <i class="bi bi-map" style="font-size:x-large; text-align:center;"></i>
                                                             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill badge badge-dark">
                                                                 {{ count($coursesPrograms[$course->course_id]) }}
                                                             </span>
                                                         </div>
                                                     @else
-                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
+                                                    <p style="text-align: center; display:inline-block; margin-left:-15px;"><i class="bi bi-info-circle-fill" data-bs-toggle="tooltip" data-bs-placement="right" title='To map a course to a program, you must first create a program from the "My Programs" section'> None</i></p>
                                                     @endif
                                                 </div>
                                             </div>
                                         </td>
                                     @endif
                                     @if ($course->last_modified_user != NULL)
-                                        <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$course->last_modified_user}}">{{$course->timeSince}}</p></td>
+                                        <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$course->last_modified_user}}">{{$course->timeSince}}</p></td>
                                     @else
                                         <td>{{$course->timeSince}}</td>
                                     @endif
                                     <td>
                                         <!-- actions drop down -->
                                         <div class="btn-group">
-                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                             <div class="dropdown-menu">
                                                 <a class="dropdown-item" href="{{route('courseWizard.step7', $course->course_id)}}">View</a>
                                                 <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($courseUsers[$course->course_id] as $counter => $courseUser){{$counter + 1}}. {{$courseUser->name}}<br>@endforeach" data-modal="addCourseCollaboratorsModal{{$course->course_id}}">
+                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($courseUsers[$course->course_id] as $counter => $courseUser){{$counter + 1}}. {{$courseUser->name}}<br>@endforeach" data-modal="addCourseCollaboratorsModal{{$course->course_id}}">
                                                     <div>
                                                         Collaborators
                                                         <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -1000,18 +1000,18 @@
                                         @endif
                                     </td>
                                     @if ($syllabus->last_modified_user != NULL)
-                                        <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$syllabus->last_modified_user}}">{{$syllabus->timeSince}}</p></td>
+                                        <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$syllabus->last_modified_user}}">{{$syllabus->timeSince}}</p></td>
                                     @else
                                         <td>{{$syllabus->timeSince}}</td>
                                     @endif
                                     <td>
                                         <!-- actions drop down -->
                                         <div class="btn-group">
-                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                             <div class="dropdown-menu">
                                                 <a class="dropdown-item" href="{{route('syllabus', $syllabus->id)}}">Edit</a>
                                                 <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($syllabiUsers[$syllabus->id] as $userIndex => $syllabusUser){{$userIndex + 1}}. {{$syllabusUser->name}}<br>@endforeach" data-modal="addSyllabusCollaboratorsModal{{$syllabus->id}}">
+                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($syllabiUsers[$syllabus->id] as $userIndex => $syllabusUser){{$userIndex + 1}}. {{$syllabusUser->name}}<br>@endforeach" data-modal="addSyllabusCollaboratorsModal{{$syllabus->id}}">
                                                     <div>
                                                         Collaborators
                                                         <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -1020,9 +1020,9 @@
                                                         </span>
                                                     </div>
                                                 </div>
-                                                <a class="dropdown-item" data-toggle="modal" data-target="#duplicateSyllabusConfirmation{{$syllabus->id}}">Duplicate</a>
+                                                <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#duplicateSyllabusConfirmation{{$syllabus->id}}">Duplicate</a>
                                                 <div class="dropdown-divider"></div>
-                                                <a class="dropdown-item text-danger" data-toggle="modal" data-target="#deleteSyllabusConfirmation{{$syllabus->id}}" href=#>Delete</a>
+                                                <a class="dropdown-item text-danger" data-bs-toggle="modal" data-bs-target="#deleteSyllabusConfirmation{{$syllabus->id}}" href=#>Delete</a>
                                             </div>
                                         </div>
 
@@ -1149,18 +1149,18 @@
                                         {{$syllabus->course_year}} {{$syllabus->course_term}}
                                     </td>
                                     @if ($syllabus->last_modified_user != NULL)
-                                        <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$syllabus->last_modified_user}}">{{$syllabus->timeSince}}</p></td>
+                                        <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$syllabus->last_modified_user}}">{{$syllabus->timeSince}}</p></td>
                                     @else
                                         <td>{{$syllabus->timeSince}}</td>
                                     @endif
                                     <td>
                                         <!-- actions drop down -->
                                         <div class="btn-group">
-                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                             <div class="dropdown-menu">
                                                 <a class="dropdown-item" href="{{route('syllabus', $syllabus->id)}}">Edit</a>
                                                 <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($syllabiUsers[$syllabus->id] as $userIndex => $syllabusUser){{$userIndex + 1}}. {{$syllabusUser->name}}<br>@endforeach" data-modal="addSyllabusCollaboratorsModal{{$syllabus->id}}">
+                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($syllabiUsers[$syllabus->id] as $userIndex => $syllabusUser){{$userIndex + 1}}. {{$syllabusUser->name}}<br>@endforeach" data-modal="addSyllabusCollaboratorsModal{{$syllabus->id}}">
                                                     <div>
                                                         Collaborators
                                                         <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -1169,7 +1169,7 @@
                                                         </span>
                                                     </div>
                                                 </div>
-                                                <a class="dropdown-item" data-toggle="modal" data-target="#duplicateSyllabusConfirmation{{$syllabus->id}}">Duplicate</a>
+                                                <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#duplicateSyllabusConfirmation{{$syllabus->id}}">Duplicate</a>
                                             </div>
                                         </div>
 
@@ -1266,18 +1266,18 @@
                                         {{$syllabus->course_year}} {{$syllabus->course_term}}
                                     </td>
                                     @if ($syllabus->last_modified_user != NULL)
-                                        <td><p data-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$syllabus->last_modified_user}}">{{$syllabus->timeSince}}</p></td>
+                                        <td><p data-bs-toggle="tooltip" data-html="true" data-bs-placement="top" title="Last updated by: {{$syllabus->last_modified_user}}">{{$syllabus->timeSince}}</p></td>
                                     @else
                                         <td>{{$syllabus->timeSince}}</td>
                                     @endif
                                     <td>
                                         <!-- actions drop down -->
                                         <div class="btn-group">
-                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
+                                            <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="bi bi-gear-fill"></i> </button>
                                             <div class="dropdown-menu">
                                                 <a class="dropdown-item" href="{{route('syllabus', $syllabus->id)}}">View</a>
                                                 <!-- <a class="dropdown-item" href="#">Collaborators</a> -->
-                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($syllabiUsers[$syllabus->id] as $userIndex => $syllabusUser){{$userIndex + 1}}. {{$syllabusUser->name}}<br>@endforeach" data-modal="addSyllabusCollaboratorsModal{{$syllabus->id}}">
+                                                <div class="dropdown-item collabIcon btn bg-transparent position-relative" data-bs-toggle="tooltip" data-html="true" data-bs-placement="right" title="@foreach($syllabiUsers[$syllabus->id] as $userIndex => $syllabusUser){{$userIndex + 1}}. {{$syllabusUser->name}}<br>@endforeach" data-modal="addSyllabusCollaboratorsModal{{$syllabus->id}}">
                                                     <div>
                                                         Collaborators
                                                         <!-- <i class="bi bi-person-plus-fill"></i> -->
@@ -1437,8 +1437,8 @@
                 </button>
             </div>
             <div class="modal-body d-flex flex-column align-items-center">
-                <button id="openUploadCourseSyllabiFile" type="button" class="btn btn-primary mb-2 w-75 rounded-pill" data-toggle="modal" data-target="#uploadCourseSyllabi" data-dismiss="modal">Automatically Create with Course Syllabi</button>
-                <button type="button" class="btn btn-outline-primary w-75 rounded-pill" data-toggle="modal" data-target="#createCourseModal" data-dismiss="modal">Create Manually</button>
+                <button id="openUploadCourseSyllabiFile" type="button" class="btn btn-primary mb-2 w-75 rounded-pill" data-bs-toggle="modal" data-bs-target="#uploadCourseSyllabi" data-dismiss="modal">Automatically Create with Course Syllabi</button>
+                <button type="button" class="btn btn-outline-primary w-75 rounded-pill" data-bs-toggle="modal" data-bs-target="#createCourseModal" data-dismiss="modal">Create Manually</button>
             </div>
         </div>
     </div>
@@ -1726,7 +1726,7 @@
         // }
 
         // Enables functionality of tool tips
-        $('[data-toggle="tooltip"]').tooltip({html:true});
+        $('[data-bs-toggle="tooltip"]').tooltip({html:true});
 
         $("form").submit(function () {
             // prevent duplicate form submissions
@@ -1748,7 +1748,7 @@
 
     $(document).ready(function () {
         // Enables functionality of tool tips
-        $('[data-toggle="tooltip"]').tooltip({html:true});
+        $('[data-bs-toggle="tooltip"]').tooltip({html:true});
 
         $('.collabIcon').click(function(event) {
             var modalId = event.currentTarget.dataset['modal'];
